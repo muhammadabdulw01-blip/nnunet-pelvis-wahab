@@ -1,0 +1,3 @@
+subdataset,cases,median_spacing_x,median_spacing_y,median_spacing_z,min_z_slices,median_z_slices,max_z_slices
+CLINIC,103,0.839,0.839,0.7999878,294,350.0,388
+CLINIC-METAL,75,0.82,0.82,0.8000488,187,350.0,351
