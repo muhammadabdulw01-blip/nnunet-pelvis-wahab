@@ -510,12 +510,12 @@
     "foreground_intensity_properties_per_channel": {
         "0": {
             "max": 1771.0,
-            "mean": 382.12701416015625,
+            "mean": 382.1272277832031,
             "median": 310.0,
             "min": -960.0,
             "percentile_00_5": -47.0,
             "percentile_99_5": 1296.0,
-            "std": 280.1560974121094
+            "std": 280.15618896484375
         }
     }
 }
