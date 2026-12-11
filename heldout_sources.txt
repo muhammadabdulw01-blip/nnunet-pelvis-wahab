@@ -1,0 +1,2 @@
+Held-out external clean adult cohort: CLINIC (dataset6, n=18)
+Held-out external metal-artifact adult cohort: CLINIC-metal (dataset7, n=14)
