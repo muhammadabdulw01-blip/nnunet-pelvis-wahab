@@ -1,0 +1,9 @@
+raw/
+preprocessed/
+results_nnunet/
+*.pth
+*.nii.gz
+*.nii
+*.dcm
+*.zip
+__pycache__/
